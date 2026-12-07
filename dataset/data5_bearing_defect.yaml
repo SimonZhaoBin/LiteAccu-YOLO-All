@@ -1,0 +1,20 @@
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+#path: D:\Python\Datasets  # dataset root dir
+#train: images\train  # train images (relative to 'path') 128 images
+#val: images\val  # val images (relative to 'path') 128 images
+#test: images\test # test images (optional)
+
+train: D:\DRL\ultralytics-yolo11-main-20250216/images_bearing_defect/train/images
+val: D:\DRL\ultralytics-yolo11-main-20250216/images_bearing_defect/valid/images
+#train: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_bearing_defect/train/images
+#val: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_bearing_defect/valid/images
+
+# Classes
+nc: 5
+
+names: ['scratches','cut','wear_tear','det_eclipse', 'burn']
+
+# 划伤，割伤，磨损，点蚀，灼伤
+# Download script/URL (optional)
+#download: https://ultralytics.com/assets/coco128.zip

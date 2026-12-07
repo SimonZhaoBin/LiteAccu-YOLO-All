@@ -1,0 +1,17 @@
+# dataset path
+train: /data_jiang/zb/mul_pcb_workpiece_detect/yolov5-5.0/VOCdevkitSafe/images/train  # 16551 images
+val: /data_jiang/zb/mul_pcb_workpiece_detect/yolov5-5.0/VOCdevkitSafe/images/val  # 4952 images
+#test: images/test
+
+# number of classes
+nc: 20 
+
+# class names
+# 类别名称（Pascal VOC2007 标准类名）
+names:
+  [
+    "aeroplane", "bicycle", "bird", "boat", "bottle",
+    "bus", "car", "cat", "chair", "cow",
+    "diningtable", "dog", "horse", "motorbike", "person",
+    "pottedplant", "sheep", "sofa", "train", "tvmonitor"
+  ]

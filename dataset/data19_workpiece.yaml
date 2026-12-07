@@ -1,0 +1,56 @@
+# PASCAL VOC dataset http://host.robots.ox.ac.uk/pascal/VOC/
+# Train command: python train.py --data voc.yaml
+# Default dataset location is next to /yolov5:
+#   /parent_folder
+#     /VOC
+#     /yolov5
+
+
+# download command/URL (optional)
+# download: bash data/scripts/get_voc.sh
+
+#train: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_workpiece/train/images
+#val: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_workpiece/valid/images
+#test: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_workpiece/test/images
+train: D:\DRL\ultralytics-yolo11-main-20250216\images_workpiece\train\images
+val: D:\DRL\ultralytics-yolo11-main-20250216\images_workpiece\valid\images
+test: D:\DRL\ultralytics-yolo11-main-20250216\images_workpiece\test\images
+
+# number of classes
+nc: 19
+
+# class names
+names: ["Flange Nut","Hexagon Column","Inner Hexagon screw","Horizontal bubble","Keybar","Plastic Cushion Pillar","Square Socket Head","Inner Round Screw","Spring Washer","T-shaped Screw",
+        "Bearing","Gear","Hexagon Screw","Hexagon Nut","Steel_Tube","Steel Block","Hexagon Socket Head","Double Outer Wire","Pagoda Joint"]
+
+#Flange Nut	法兰螺母 867
+#Hexagon Column	六角支撑铜柱903  920
+#Inner Hexagon screw
+#Horizontal bubble		水平仪 897
+#Keybar	垫片 945
+
+#Plastic Cushion Pillar	塑料缓冲柱 908
+#Square Socket Head	矩形螺母 924
+#Inner Round Screw	圆头螺丝 889
+#Spring Washer	弹簧垫圈 940
+#T-shaped Screw	T 型螺丝 910
+
+#Bearing  轴承
+#Gear  齿轮
+#Hexagon Screw 外六角螺丝
+#Hexagon Nut 六角螺母
+#Steel Tube 钢管
+
+#Steel Block   刚块 
+#Hexagon Socket Head 六角批头
+#Double Outer Wire 双外丝
+#Pagoda Joint 接头
+
+
+
+
+
+
+
+
+

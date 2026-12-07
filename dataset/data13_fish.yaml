@@ -1,0 +1,13 @@
+train: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_fish/train/images
+val: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_fish/valid/images
+test: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_fish/test/images
+
+nc: 13
+names: ['AngelFish', 'BlueTang', 'ButterflyFish', 'ClownFish', 'GoldFish', 'Gourami', 'MorishIdol', 'PlatyFish', 'RibbonedSweetlips', 'ThreeStripedDamselfish', 'YellowCichlid', 'YellowTang', 'ZebraFish']
+
+roboflow:
+  workspace: zehra-acer
+  project: fish-detection-fztlb
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/zehra-acer/fish-detection-fztlb/dataset/5

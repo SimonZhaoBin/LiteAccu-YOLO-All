@@ -1,0 +1,10 @@
+# dataset path
+train: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_safe/train/images
+val: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_safe/valid/images
+test: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_safe/test/images
+
+# number of classes
+nc: 4 
+
+# class names
+names: ['vest', 'no-helmet', 'helmet', 'no-vest']

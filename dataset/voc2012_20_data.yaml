@@ -1,0 +1,18 @@
+# dataset path
+train: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/PASCAL-VOC/images/train2012
+val: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/PASCAL-VOC/images/val2012
+#test: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/PASCAL-VOC/images/test
+#test: images/test
+
+# number of classes
+nc: 20 
+
+# class names
+# 类别名称（与 VOC2012 的官方类别一致）
+names:
+  [
+    "aeroplane", "bicycle", "bird", "boat", "bottle",
+    "bus", "car", "cat", "chair", "cow",
+    "diningtable", "dog", "horse", "motorbike", "person",
+    "pottedplant", "sheep", "sofa", "train", "tvmonitor"
+  ]

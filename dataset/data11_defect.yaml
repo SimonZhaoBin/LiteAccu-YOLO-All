@@ -1,0 +1,41 @@
+# PASCAL VOC dataset http://host.robots.ox.ac.uk/pascal/VOC/
+# Train command: python train.py --data voc.yaml
+# Default dataset location is next to /yolov5:
+#   /parent_folder
+#     /VOC
+#     /yolov5
+
+
+# download command/URL (optional)
+# download: bash data/scripts/get_voc.sh
+
+train: ../images_defect/train/images
+val: ../images_defect/valid/images
+test: ../images_defect/test/images
+
+# number of classes
+nc: 11
+
+# class names
+names: ['1_chongkong' , '2_hanfeng' , '3_yueyawan' , '4_shuiban' , '5_youban' ,  '6_siban' ,  '7_yiwu' , '8_yahen' , '9_zhehen' , '10_yaozhe', '11_guahen']
+
+#yueyawan
+#zhehen
+#siban
+#shuiban
+#hanfeng
+#yiwu
+#youban
+#yahen
+#chongkong
+#yaozhe
+#guahen
+
+
+
+
+
+
+
+
+
