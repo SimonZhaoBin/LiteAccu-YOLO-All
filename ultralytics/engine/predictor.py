@@ -341,6 +341,10 @@ class BasePredictor:
                 conf=self.args.show_conf,
                 labels=self.args.show_labels,
                 im_gpu=None if self.args.retina_masks else im[i],
+                # Bin Zhao
+                #font='Arial',  # 字体
+                #font_size=1,  # 字体大小（像素）
+                #line_width=3,  # 边界框线宽
             )
 
         # Save results

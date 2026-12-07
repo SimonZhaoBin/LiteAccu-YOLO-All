@@ -19,7 +19,7 @@ from ultralytics import YOLO
 if __name__ == '__main__':
     #model = YOLO('ultralytics/cfg/models/11/yolo11-simon.yaml')
 	#model = YOLO('ultralytics/cfg/models/11/yolo11-simonxxx.yaml')
-    model = YOLO('ultralytics/cfg/models/11/yolo11.yaml')
+    #model = YOLO('ultralytics/cfg/models/11/yolo11.yaml')
 
     #model = YOLO('ultralytics/cfg/models/11/yolo11-C3k2-DynamicConv.yaml')
 
@@ -32,7 +32,7 @@ if __name__ == '__main__':
     #model = YOLO('ultralytics/cfg/models/11/yolo11-C3k2-DBB.yaml')
 
     #model = YOLO('ultralytics/cfg/models/11/yolo11-C3k2-PConv.yaml')
-    #model = YOLO('ultralytics/cfg/models/11/yolo11-C3k2-OREPA.yaml')
+    model = YOLO('ultralytics/cfg/models/11/yolo11-C3k2-OREPA.yaml')
     #model = YOLO('ultralytics/cfg/models/11/yolo11-LSCD.yaml')
 
     #model = YOLO('ultralytics/cfg/models/11/yolo11-C3k2-DRB.yaml')  #82
@@ -42,23 +42,32 @@ if __name__ == '__main__':
   
     #model.load('yolo11n.pt') # loading pretrain weights
     #model.train(data='/root/dataset/dataset_visdrone/data.yaml',
-    model.train(data='dataset/data19_workpiece.yaml',
+    #model.train(data='dataset/data19_workpiece.yaml',
     #model.train(data='dataset/voc2012_20_data.yaml',
     #model.train(data='dataset/voc2007_20_data.yaml',
 
-    #model.train(data='dataset/data8_pcb.yaml',
+    #model.train(data='dataset/data5_bearing_defect.yaml',
+    #odel.train(data='dataset/data8_pcb.yaml',
     #model.train(data='dataset/safe4_data.yaml',
+    ####################################################################################################################
+    #model.train(data='dataset/data4_MRI_of_brain_tumors.yaml',
+    #model.train(data='dataset/data5_tongue_diagnosis.yaml',
+    #model.train(data='dataset/data21_tongue_diagnosis.yaml',
     #model.train(data='dataset/data5_pneumonia.yaml',
+    #model.train(data='dataset/data2_gastric_cancer.yaml',
+    #model.train(data='dataset/data2_intestinal_polyp.yaml',
+    ####################################################################################################################
     #model.train(data='dataset/data5_seabed_animals.yaml',
     #model.train(data='dataset/data11_defect.yaml',
     #model.train(data='dataset/data13_fish.yaml',
     #model.train(data='dataset/data5_bearing_defect.yaml',
 
+    model.train(data='dataset/data6_traffic_sign.yaml',
                 cache=False,
                 imgsz=640,
                 epochs=500,
                 #epochs=2,
-                batch=128,
+                batch=64,
                 #batch=16,
                 close_mosaic=0,
                 workers=4, # Windows下出现莫名其妙卡主的情况可以尝试把workers设置为0

@@ -1,6 +1,7 @@
-train: D:\DRL\ultralytics-yolo11-main-20250216\images_pcb\train\images
-val: D:\DRL\ultralytics-yolo11-main-20250216\images_pcb\valid\images
-test: D:\DRL\ultralytics-yolo11-main-20250216\images_pcb\test\images
+path: D:\DRL\ultralytics-yolo11-main-20260123  # dataset root dir
+train: images_pcb\train\images
+val: images_pcb\valid\images
+test: images_pcb\test\images
 
 #train: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_pcb/train/images
 #val: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_pcb/valid/images

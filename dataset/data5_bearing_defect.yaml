@@ -4,9 +4,9 @@
 #train: images\train  # train images (relative to 'path') 128 images
 #val: images\val  # val images (relative to 'path') 128 images
 #test: images\test # test images (optional)
-
-train: D:\DRL\ultralytics-yolo11-main-20250216/images_bearing_defect/train/images
-val: D:\DRL\ultralytics-yolo11-main-20250216/images_bearing_defect/valid/images
+path: D:\DRL\ultralytics-yolo11-main-20260123  # dataset root dir
+train: images_bearing_defect\train\images
+val: images_bearing_defect\valid\images
 #train: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_bearing_defect/train/images
 #val: /data_jiang/zb/Simon/mul_yolov11_detect/ultralytics-yolo11-main-20250216/images_bearing_defect/valid/images
 

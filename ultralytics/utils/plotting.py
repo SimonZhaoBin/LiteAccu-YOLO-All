@@ -185,8 +185,11 @@ class Annotator:
         else:  # use cv2
             assert im.data.contiguous, "Image not contiguous. Apply np.ascontiguousarray(im) to Annotator input images."
             self.im = im if im.flags.writeable else im.copy()
-            self.tf = max(self.lw - 1, 1)  # font thickness
-            self.sf = self.lw / 3  # font scale
+            #self.tf = max(self.lw - 1, 1)  # font thickness
+            #self.sf = self.lw / 3  # font scale
+
+            self.tf = max(self.lw*2 - 1, 1)  # font thickness
+            self.sf = self.lw*2 / 3  # font scale
         # Pose
         self.skeleton = [
             [16, 14],
@@ -613,6 +616,7 @@ class Annotator:
             label,
             (text_x, text_y),
             0,
+            #fontScale=5,
             fontScale=self.sf,
             color=txt_color,
             thickness=self.tf,
@@ -633,6 +637,7 @@ class Annotator:
             margin (int): gap between text and rectangle for better display
         """
         text_size = cv2.getTextSize(text, 0, fontScale=self.sf, thickness=self.tf)[0]
+        #text_size = cv2.getTextSize(text, 0, fontScale=1, thickness=self.tf)[0]
         text_x = x_center - text_size[0] // 2
         text_y = y_center + text_size[1] // 2
 

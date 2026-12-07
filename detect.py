@@ -15,12 +15,13 @@ if __name__ == '__main__':
     #model = YOLO('runs/train/FAST-YOLO-pcb/weights/best.pt') # select your model.pt path
     #model = YOLO('runs/train/FAST-YOLO-workpiece/weights/best.pt') # select your model.pt path
     
-    model.predict(source='images_workpiece/train/images/',
+    #model.predict(source='images_workpiece/train/images/',
     #model.predict(source='images_workpiece/train/images/',
     #model.predict(source='PASCAL-VOC/images/train2012',
     #model.predict(source='images_pcb/test/images/',
     #model.predict(source='images_safe/test/images/',
     #model.predict(source='images_pneumonia-detection/train/images/',
+    model.predict(source='images_gastric_cancer_detection/images/train/',
     #model.predict(source='images_defect/train/images/',
     #model.predict(source='images_seabed_animals/valid/images/',
     #model.predict(source='images_fish/valid/images/',
@@ -33,6 +34,8 @@ if __name__ == '__main__':
                   project='runs/detect',
                   name='exp',
                   save=True,
+                  #line_width=2,  # 边界框线宽
+                  #font_size=2.0,  # 字体大小（默认值，可增加）
                   # conf=0.2,
                   # iou=0.7,
                   # agnostic_nms=True,

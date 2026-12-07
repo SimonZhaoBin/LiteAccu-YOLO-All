@@ -1,0 +1,13 @@
+# dataset path
+
+path: D:\DRL\ultralytics-yolo11-main-20260123\
+
+train: images_traffic_sign/split/train/images #2015
+val: images_traffic_sign/split/valid/images #223
+#test: /home/zb/ultralytics-yolo11-main/all-new-dataset/test/images
+
+# number of classes
+nc: 6
+
+# class names
+names: ['go', 'right', 'park', 'red', 'green', 'crosswalk']
